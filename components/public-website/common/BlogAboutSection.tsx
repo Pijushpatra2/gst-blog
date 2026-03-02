@@ -28,7 +28,7 @@ export default function BlogAboutSection() {
             {/* Big Image */}
             <div className="relative w-[380px] h-[480px] rounded-[40px] overflow-hidden">
               <Image
-                src="https://images.unsplash.com/photo-1499750310107-5fef28a66643"
+                src="home/h-a2.jpg"
                 alt="Blog team working"
                 fill
                 className="object-cover"
@@ -38,7 +38,7 @@ export default function BlogAboutSection() {
             {/* Small Bottom Image */}
             <div className="absolute bottom-[-30px] right-[-40px] w-[260px] h-[300px] rounded-[30px] overflow-hidden border-8 border-[#f3f3f3]">
               <Image
-                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f"
+                src="home/h-a.jpg"
                 alt="Content creators"
                 fill
                 className="object-cover"
